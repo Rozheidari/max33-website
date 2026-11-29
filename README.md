@@ -4,7 +4,7 @@ An animated landing page for **MAX33**, built with React and Vite. The website b
 
 > **Mouse-triggered experience:** key animations and visual responses are triggered by mouse movement and interaction. For the intended experience, open the site on a desktop or laptop and move your pointer across the page. Touch devices do not provide the same mouse input, so some interactions may feel different.
 
-[Preview of the MAX33 website](website_look.png)
+[Preview of the MAX33 website](max33-preview.gif)
 
 ## Features
 
